@@ -1,0 +1,10 @@
+services:
+  rwaas:
+    build:
+      context: .
+      dockerfile: Containerfile
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PORT=${PORT:-8000}
